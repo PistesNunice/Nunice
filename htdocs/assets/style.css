@@ -1,0 +1,217 @@
+:root{--nit:#0c0d4c;--gel:#91c4f2;--lila:#9d79bc;--blau:#8ca0d7;--boira:#e7ecef;--pruna:#a14da0;--pruna2:#7e1f86}
+body{font-family:Poppins,sans-serif;color:var(--nit);min-height:100vh;display:flex;flex-direction:column}main{flex:1}
+h1,h2,h3,.navbar-brand,.marca{font-family:Quattrocento,serif;font-weight:700}h1{font-size:clamp(2.2rem,5vw,3.8rem)}h3{font-size:1.3rem}
+.navbar,footer{background:var(--nit);color:#fff}.navbar-brand{font-size:1.8rem}footer{padding:2.5rem 0;margin-top:4rem}footer a{color:var(--gel)}.marca{font-size:3rem}
+.btn-nunice{background:var(--pruna);color:#fff;border-radius:2rem;padding:.6rem 1.6rem}.btn-nunice:hover,.btn-nunice:focus{background:var(--pruna2);color:#fff}
+.hero{background:radial-gradient(circle at 80% 20%,var(--blau),transparent 55%),var(--nit);color:#fff;padding:5rem 0 7rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;width:140%;height:220px;left:-20%;bottom:-160px;background:#fff;border-radius:50%;box-shadow:0 -18px 0 -14px var(--gel),0 -38px 0 -34px var(--lila)}
+.franja{background:var(--boira);padding:2.5rem 0}
+.targeta{display:block;height:100%;border:1px solid var(--boira);border-radius:1.2rem;overflow:hidden;color:inherit;text-decoration:none}
+.targeta:hover,.targeta:focus{border-color:var(--pruna)}
+.foto{display:block;width:100%;height:200px;object-fit:cover}.foto.gran{height:340px}
+.gel{background:repeating-radial-gradient(ellipse at 20% 120%,transparent 0 38px,#fff9 39px 41px),linear-gradient(135deg,var(--gel),var(--blau) 60%,var(--lila))}
+.caixa{background:var(--boira);border-radius:1.2rem;padding:1.5rem}
+/* LOGO DEL HEADER */
+.logo-header {
+    display: block;
+    width: 55px !important;
+    height: 55px !important;
+    max-width: 55px !important;
+    object-fit: contain;
+}
+
+
+/* ===== FOOTER NUNICE ===== */
+
+footer.footer-nunice {
+    background: var(--nit);
+    color: white;
+    padding: 3rem 0 1rem;
+    margin-top: 4rem;
+}
+
+/* TÍTULOS */
+.footer-nunice h5 {
+    font-family: Quattrocento, serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--gel);
+    margin-bottom: 1.4rem;
+}
+
+/* LOGO */
+.footer-marca .logo-footer {
+    display: block;
+    width: 150px !important;
+    height: 70px !important;
+    object-fit: contain;
+    margin: 0;
+    transition: transform .3s ease;
+}
+
+.footer-marca .logo-footer:hover {
+    transform: scale(1.05);
+}
+
+/* CONTACTO */
+.footer-contacte p {
+    margin-bottom: 1rem;
+    font-size: .95rem;
+}
+
+.footer-contacte i {
+    color: var(--gel);
+    margin-right: .6rem;
+    font-size: 1.1rem;
+}
+
+/* ENLACES BLANCOS */
+.footer-nunice a {
+    color: #fff;
+    text-decoration: none;
+    transition: color .25s ease;
+}
+
+.footer-nunice a:hover {
+    color: var(--gel);
+}
+
+/* NAVEGACIÓN */
+.footer-enllacos a {
+    display: block;
+    margin-bottom: .75rem;
+    font-size: .95rem;
+}
+
+/* COPYRIGHT */
+.footer-inferior {
+    border-top: 1px solid rgba(145,196,242,.3);
+    margin-top: 2.5rem;
+    padding-top: 1.3rem;
+    text-align: center;
+}
+
+.footer-inferior p {
+    color: var(--boira);
+    font-size: .8rem;
+    margin: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 767px) {
+
+    footer.footer-nunice {
+        text-align: center;
+        padding-top: 2.5rem;
+    }
+
+    .footer-marca .logo-footer {
+        margin: 0 auto;
+    }
+
+    .footer-contacte,
+    .footer-enllacos {
+        text-align: center;
+    }
+
+    .footer-nunice h5 {
+        margin-bottom: 1rem;
+    }
+}
+
+/* ===== MÓVIL (no afecta al ordenador) ===== */
+@media (max-width:767px){
+  /* Header: barra con logo y botón de menú */
+  .navbar{padding:.6rem 0;box-shadow:0 2px 0 var(--gel)}
+  .navbar .container{padding:0 1.25rem}
+  .navbar-brand{padding:0;margin:0;display:flex;align-items:center;gap:.6rem}
+  .navbar-brand::after{content:"Nunice";font-size:1.6rem}
+  .logo-header{width:46px!important;height:46px!important}
+  .navbar-toggler{border:0;background:rgba(145,196,242,.15);border-radius:50%;width:46px;height:46px;padding:0}
+  .navbar-toggler-icon{width:1.3rem;height:1.3rem;vertical-align:middle}
+  #menu{text-align:center;padding:.75rem 0 .5rem}
+  #menu .nav-link{color:#fff;font-size:1.05rem;padding:.75rem}
+  #menu .nav-compte{background:var(--pruna);border-radius:2rem;max-width:220px;margin:.5rem auto 0}
+
+  /* Textos y botones centrados */
+  main .container{text-align:center}
+  main ul{list-style:none;padding:0}
+  h1{font-size:2.2rem}
+  .hero{padding:3rem 0 6rem}
+  .franja .container{flex-direction:column}
+  main .btn-nunice{display:block;width:100%;max-width:320px;margin:1rem auto;padding:.8rem 1.5rem}
+  main .table{display:block;overflow-x:auto;text-align:left}
+
+  /* Footer */
+  footer.footer-nunice{text-align:center;margin-top:3rem;border-radius:2rem 2rem 0 0;padding:2rem 0 1rem}
+  .footer-marca .logo-footer{margin:0 auto}
+  .footer-contacte,.footer-enllacos{border-top:1px solid rgba(145,196,242,.25);padding-top:1.5rem}
+  .footer-enllacos .footer-contingut{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+  .footer-enllacos a{margin:0;padding:.25rem 0}
+  .footer-enllacos a:last-child{grid-column:1/-1}
+}
+/* PÁGINA ENTRA */
+.acces{max-width:440px;margin:1rem auto;padding:2rem 1.5rem;background:#fff;border-radius:1.5rem;border-top:6px solid var(--gel);box-shadow:0 15px 40px rgba(12,13,77,.15);text-align:center}
+.acces label{text-align:left;font-weight:500}
+.acces .form-control{border-radius:.8rem;padding:.7rem 1rem;background:var(--boira)}
+.acces .nav-pills{background:var(--boira);border-radius:2rem;padding:.3rem}
+.acces .nav-pills .nav-link{border-radius:2rem;color:var(--nit)}
+.acces .nav-pills .nav-link.active{background:var(--nit);color:#fff}
+
+/* TARJETAS AL PASAR EL RATÓN */
+.targeta{transition:transform .3s,box-shadow .3s,background .3s}
+.targeta .foto{transition:transform .4s}
+.targeta:hover,.targeta:focus-visible{transform:translateY(-8px);border-color:var(--nit);background:var(--nit);color:#fff;box-shadow:0 18px 35px rgba(12,13,77,.25)}
+.targeta:hover .foto,.targeta:focus-visible .foto{transform:scale(1.06)}
+
+/* COPOS DE NIEVE */
+.neu{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.neu span{position:absolute;top:-10%;color:#fff;opacity:.7;animation:caure linear infinite}
+@keyframes caure{to{top:100%;transform:translateX(40px) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.neu{display:none}}
+
+#menu .nav-compte .bi,
+#menu .nav-compte .bi::before {
+  display: block;
+  line-height: 1;
+}
+
+@media (min-width: 768px) {
+  #menu .navbar-nav { align-items: center; }
+}
+/* FOTO DEL INICIO */
+.banner{position:relative}
+.banner img{display:block;width:100%;height:auto}
+.banner p{position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;padding:1rem;text-align:center;color:#fff;font-family:Quattrocento,serif;font-size:clamp(1.6rem,4vw,3rem);font-weight:700;background:rgba(12,13,77,.35)}
+
+/* MUÑECO DE NIEVE */
+footer.footer-nunice{position:relative}
+.ninot{position:absolute;right:1rem;bottom:.5rem;width:55px}
+
+/* CUENTA Y PATINADORA */
+.acces{margin-left:0}
+.patinadora{width:100%;max-width:380px;animation:patinar 3s ease-in-out infinite alternate}
+@keyframes patinar{from{transform:translateX(-20px)}to{transform:translateX(20px)}}
+
+@media (max-width:767px){
+
+  footer.footer-nunice{padding-bottom:5rem}
+  .acces{margin:1rem auto}
+  .patinadora{max-width:220px}
+}
+@media (prefers-reduced-motion:reduce){.patinadora{animation:none}}
+/* DÍAS Y HORAS DE RESERVA */
+.dia{max-width:420px;margin-bottom:.6rem;border:2px solid var(--boira);border-radius:1rem;background:#fff}
+.dia summary{padding:.8rem 1rem;font-weight:600;cursor:pointer}
+.dia[open]{border-color:var(--gel)}
+.dia[open] summary{background:var(--boira);border-radius:.85rem .85rem 0 0}
+.hores{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;padding:.8rem}
+.hores .btn{border:2px solid var(--nit);color:var(--nit);border-radius:2rem}
+.hores .btn-check:checked+.btn{background:var(--nit);border-color:var(--nit);color:#fff}
+@media (max-width:767px){.dia{margin-left:auto;margin-right:auto}}
+/* Apartats del panell d'administració: mateix color que la capçalera */
+.apartats .nav-link{color:var(--nit);border:2px solid var(--nit);border-radius:2rem}
+.apartats .nav-link.active{background:var(--nit);color:#fff}
+
+/* Avisos: per sobre de la pàgina */
+.avis{position:fixed;top:1rem;left:50%;transform:translateX(-50%);width:min(92vw,32rem);z-index:2000;text-align:center}
